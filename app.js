@@ -367,7 +367,7 @@
   function markCounted() { try { localStorage.setItem(FLAG, "1"); } catch (e) {} }
 
   document.addEventListener("click", function (e) {
-    var a = e.target.closest && e.target.closest('a[href$="EviLock.apk"]');
+    var a = e.target.closest && e.target.closest('a[href*="id=com.evilock.android"]');
     if (!a || counted()) return;
     markCounted();
     try {
